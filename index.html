@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista de Compras Interactiva</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body onload="iniciar()">
+    <header>
+      <h1>Lista de Compras</h1>
+      <p>Agrega, elimina o modificar productos</p>
+    </header>
+
+    <main>
+      <section class="formulario">
+        <input
+          type="text"
+          id="productoInput"
+          placeholder="Escribe un producto..."
+        />
+        <button id="btnAgregar">Agregar producto</button>
+      </section>
+
+      <ul id="listaProductos">
+        <li class="item">Pan</li>
+        <li class="item">Leche</li>
+      </ul>
+
+      <button id="btnClonar">Duplicar primer producto</button>
+    </main>
+
+    <footer>
+      <p>Hecho por Julian Martinez, Esai Davila, Camilo Pertuz</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
